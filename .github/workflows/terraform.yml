@@ -46,7 +46,7 @@ jobs:
     name: Using terraform_state_artifact with custom apply flag
     steps:
       - id: terraform_apply_custom
-        uses: sturlabragason/terraform_state_artifact@v1
+        uses: sturlabragason/terraform_state_artifact@v2
         with:
           encryptionkey: ${{ secrets.pat }}
           custom_apply_flags: '-no-color'
